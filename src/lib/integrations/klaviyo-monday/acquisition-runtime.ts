@@ -51,6 +51,7 @@ type Profile = {
   lastName: string | null;
   phone: string | null;
   company: string | null;
+  contactEnquiry: string | null;
   mondayContactId: string | null;
   acquisitionSource: string | null;
   canReceiveMarketing: boolean;
@@ -131,6 +132,7 @@ function mapProfile(resource: any): Profile {
     lastName: text(attrs.last_name),
     phone: text(attrs.phone_number),
     company: text(attrs.organization) || text(props.Company) || text(props["Company Name"]),
+    contactEnquiry: text(props["Contact Enquiry"]),
     mondayContactId: text(props["Monday Contact ID"]),
     acquisitionSource: text(props["Acquisition Source"]),
     canReceiveMarketing: marketing.can_receive_email_marketing === true,
@@ -184,7 +186,9 @@ async function createContactUs(profile: Profile, source: ApprovedInboundSource) 
   const values: Record<string, unknown> = {
     [CONTACT_US.email]: profile.email,
     [CONTACT_US.subscribed]: { label: "Subscribed" },
-    [CONTACT_US.comments]: `Klaviyo inbound intake | Profile ID: ${profile.id} | Source: ${source}`,
+    ...(source === "Contact Us" && profile.contactEnquiry
+      ? { [CONTACT_US.comments]: { text: profile.contactEnquiry } }
+      : {}),
   };
   if (profile.firstName) values[CONTACT_US.firstName] = profile.firstName;
   if (profile.lastName) values[CONTACT_US.lastName] = profile.lastName;
@@ -221,6 +225,9 @@ async function intakeProfile(profile: Profile, source: ApprovedInboundSource, mo
   const matches = await contactUsMatches(profile.email);
   if (matches.length > 1) throw new Error(`Multiple Contact Us items found for ${profile.email}; refusing duplicate intake.`);
   if (matches.length === 1) return { action: "already-present", profileId: profile.id, email: profile.email, contactUsItemId: matches[0].id };
+  if (source === "Contact Us" && !profile.contactEnquiry) {
+    return { action: "blocked-missing-contact-enquiry", profileId: profile.id, email: profile.email };
+  }
   if (mode === "preview") return { action: "would-create", profileId: profile.id, email: profile.email, source };
   const contactUsItemId = await createContactUs(profile, source);
   return { action: "created", profileId: profile.id, email: profile.email, source, contactUsItemId };

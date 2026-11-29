@@ -39,6 +39,7 @@ type Profile = {
   lastName: string | null;
   phone: string | null;
   company: string | null;
+  contactEnquiry: string | null;
   mondayContactId: string | null;
   acquisitionSource: string | null;
   canReceiveMarketing: boolean;
@@ -115,6 +116,7 @@ function mapProfile(resource: any): Profile {
     phone: text(attrs.phone_number),
     company:
       text(attrs.organization) || text(props.Company) || text(props["Company Name"]),
+    contactEnquiry: text(props["Contact Enquiry"]),
     mondayContactId: text(props["Monday Contact ID"]),
     acquisitionSource: text(props["Acquisition Source"]),
     canReceiveMarketing: marketing.can_receive_email_marketing === true,
@@ -177,8 +179,9 @@ async function createContactUs(profile: Profile, source: StandardInboundSource) 
   const values: Record<string, unknown> = {
     [CONTACT_US.email]: { email: profile.email, text: profile.email },
     [CONTACT_US.subscribed]: { label: "Subscribed" },
-    [CONTACT_US.comments]:
-      `Klaviyo inbound intake | Profile ID: ${profile.id} | Source: ${source}`,
+    ...(source === "Contact Us" && profile.contactEnquiry
+      ? { [CONTACT_US.comments]: { text: profile.contactEnquiry } }
+      : {}),
   };
   if (profile.firstName) values[CONTACT_US.firstName] = profile.firstName;
   if (profile.lastName) values[CONTACT_US.lastName] = profile.lastName;
@@ -301,6 +304,16 @@ export async function recoverStandardInboundProfilesV2(
         source: profile.acquisitionSource,
         action: "awaiting-contact-automation",
         contactUsItemId: contactUs[0].id,
+      });
+      continue;
+    }
+
+    if (profile.acquisitionSource === "Contact Us" && !profile.contactEnquiry) {
+      results.push({
+        profileId: profile.id,
+        email: profile.email,
+        source: profile.acquisitionSource,
+        action: "blocked-missing-contact-enquiry",
       });
       continue;
     }

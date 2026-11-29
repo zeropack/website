@@ -18,10 +18,10 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
     "packaging claims",
     "greenwashing"
   ],
-  "heroImage": "/images/articles/ZP-AU-2026-003/hero.webp",
-  "heroAlt": "A person reviewing a plain packaging sample and claim-review papers with a magnifying glass.",
-  "heroWidth": 1400,
-  "heroHeight": 788,
+  "heroImage": "https://gwra1fss97zwjqtb.public.blob.vercel-storage.com/articles/ZP-AU-2026-003/hero-web.png",
+  "heroAlt": "A hand places a packaging material sample beside an unfilled review checklist and unbranded packaging samples.",
+  "heroWidth": 1672,
+  "heroHeight": 941,
   "primaryKeyword": "environmental claims packaging Australia",
   "secondaryKeywords": [
     "ACCC greenwashing priorities",

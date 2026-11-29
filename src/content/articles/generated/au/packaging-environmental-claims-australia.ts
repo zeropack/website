@@ -56,8 +56,17 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
       "heading": "Review the whole impression, not just one sentence",
       "paragraphs": [
         "A claim is rarely experienced as text in isolation. Customers may see a headline beside a product image, a symbol on the packaging, a qualification in small print and a longer explanation on a web page. Together, these elements shape the impression.",
-        "When checking a packaging claim, review:",
-        "• the main words and headline; • colours, icons, illustrations and product imagery; • which part of the packaging the statement appears to describe; • qualifications, exclusions and conditions; • where the supporting explanation is placed; and • whether the same claim appears consistently across packaging and online material.",
+        "When checking a packaging claim, review:"
+      ],
+      "bullets": [
+        "the main words and headline;",
+        "colours, icons, illustrations and product imagery;",
+        "which part of the packaging the statement appears to describe;",
+        "qualifications, exclusions and conditions;",
+        "where the supporting explanation is placed; and",
+        "whether the same claim appears consistently across packaging and online material."
+      ],
+      "afterListParagraphs": [
         "A detailed explanation elsewhere may not correct an immediate impression if customers are unlikely to see or understand it in time. The practical question is not only “Can we support these words?” but also “Does the evidence support the message the full presentation communicates?”"
       ]
     },
@@ -65,8 +74,16 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
       "id": "define-the-claim-before-gathering-evidence",
       "heading": "Define the claim before gathering evidence",
       "paragraphs": [
-        "Write down the claim in plain language and specify its boundaries. For example:",
-        "• Is the statement about the whole pack, one component, or a particular layer? • Does it describe material content, certification, performance, disposal or emissions? • Does it apply to every product in the range, or only a named product or specification? • Are there conditions, locations, time periods or facilities that affect the claim? • Is the customer being asked to take a particular action?",
+        "Write down the claim in plain language and specify its boundaries. For example:"
+      ],
+      "bullets": [
+        "Is the statement about the whole pack, one component, or a particular layer?",
+        "Does it describe material content, certification, performance, disposal or emissions?",
+        "Does it apply to every product in the range, or only a named product or specification?",
+        "Are there conditions, locations, time periods or facilities that affect the claim?",
+        "Is the customer being asked to take a particular action?"
+      ],
+      "afterListParagraphs": [
         "This step helps avoid a common mismatch: evidence about one component or condition is used to support a broader statement about the entire product or its end-of-life outcome.",
         "If the evidence only supports a narrower statement, narrow the wording and make the scope clear."
       ]
@@ -75,8 +92,16 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
       "id": "match-the-evidence-to-the-exact-wording",
       "heading": "Match the evidence to the exact wording",
       "paragraphs": [
-        "Keep a record showing what supports each claim and where that evidence came from. The file should make it possible for someone else to understand:",
-        "1. the exact wording and visual presentation being reviewed; 2. the product, component or activity the claim concerns; 3. the source evidence and its date; 4. any limits, assumptions or conditions; and 5. who owns the review and when it should be checked again.",
+        "Keep a record showing what supports each claim and where that evidence came from. The file should make it possible for someone else to understand:"
+      ],
+      "numberedList": [
+        "the exact wording and visual presentation being reviewed;",
+        "the product, component or activity the claim concerns;",
+        "the source evidence and its date;",
+        "any limits, assumptions or conditions; and",
+        "who owns the review and when it should be checked again."
+      ],
+      "afterListParagraphs": [
         "Evidence should match the specific claim. A supplier document about a raw material, for example, may not by itself establish a claim about a finished package or how it will be handled after use. Similarly, evidence that a material meets a defined standard should not be presented as proof of every environmental benefit a customer might infer.",
         "Keep the source accessible to the people responsible for marketing, packaging artwork and product specifications. If the wording changes, check that the evidence still supports the revised claim."
       ]
@@ -102,8 +127,17 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
       "id": "a-practical-review-before-artwork-or-campaign-approval",
       "heading": "A practical review before artwork or campaign approval",
       "paragraphs": [
-        "Before approving a new environmental claim, ask:",
-        "1. What exact customer takeaway do the words and visuals create? 2. Which product, component, attribute and conditions does the claim cover? 3. What current evidence supports that precise takeaway? 4. Are important limits visible and understandable at the point of the claim? 5. Does the same wording appear consistently across packaging and marketing? 6. Who will recheck the claim if the product, evidence or relevant guidance changes?",
+        "Before approving a new environmental claim, ask:"
+      ],
+      "numberedList": [
+        "What exact customer takeaway do the words and visuals create?",
+        "Which product, component, attribute and conditions does the claim cover?",
+        "What current evidence supports that precise takeaway?",
+        "Are important limits visible and understandable at the point of the claim?",
+        "Does the same wording appear consistently across packaging and marketing?",
+        "Who will recheck the claim if the product, evidence or relevant guidance changes?"
+      ],
+      "afterListParagraphs": [
         "If the answer to any of these questions is uncertain, pause the claim and narrow it to what the available evidence supports. If the issue involves how the law applies to a specific business or representation, obtain legal advice."
       ]
     },
@@ -118,8 +152,16 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
     {
       "id": "sources-and-further-reading",
       "heading": "Sources and further reading",
-      "paragraphs": [
-        "• [ACCC compliance and enforcement priorities](https://www.accc.gov.au/about-us/accc-strategy-and-priorities/compliance-and-enforcement-priorities) • [ACCC environmental and sustainability claims guidance](https://www.accc.gov.au/consumers/advertising-and-promotions/environmental-and-sustainability-claims) • [ACCC: guidance on business emissions claims to consumers, 20 October 2026](https://www.accc.gov.au/media-release/accc-releases-guidance-on-business-emissions-claims-to-consumers) • [A guide to making emissions claims to consumers, October 2026](https://www.accc.gov.au/system/files/making-emissions-claims-to-consumers_1.pdf) • [Competition and Consumer Act 2010, Schedule 2: Australian Consumer Law](https://www.legislation.gov.au/C2004A00109/2026-05-27/2026-05-27/text/original/pdf/4) • [ACCC: A guide to making environmental claims for business](https://www.accc.gov.au/about-us/publications/a-guide-to-making-environmental-claims-for-business)",
+      "paragraphs": [],
+      "bullets": [
+        "[ACCC compliance and enforcement priorities](https://www.accc.gov.au/about-us/accc-strategy-and-priorities/compliance-and-enforcement-priorities)",
+        "[ACCC environmental and sustainability claims guidance](https://www.accc.gov.au/consumers/advertising-and-promotions/environmental-and-sustainability-claims)",
+        "[ACCC: guidance on business emissions claims to consumers, 20 October 2026](https://www.accc.gov.au/media-release/accc-releases-guidance-on-business-emissions-claims-to-consumers)",
+        "[A guide to making emissions claims to consumers, October 2026](https://www.accc.gov.au/system/files/making-emissions-claims-to-consumers_1.pdf)",
+        "[Competition and Consumer Act 2010, Schedule 2: Australian Consumer Law](https://www.legislation.gov.au/C2004A00109/2026-05-27/2026-05-27/text/original/pdf/4)",
+        "[ACCC: A guide to making environmental claims for business](https://www.accc.gov.au/about-us/publications/a-guide-to-making-environmental-claims-for-business)"
+      ],
+      "afterListParagraphs": [
         "This article provides general information only and is not legal advice. It does not determine whether any particular claim or business complies with the law."
       ]
     }

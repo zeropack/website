@@ -3,7 +3,7 @@ import type { Article } from "../../types";
 export const packagingEnvironmentalClaimsAustralia: Article = {
   "slug": "packaging-environmental-claims-australia",
   "title": "ACCC keeps greenwashing in focus for 2026–27: what packaging claims brands should review",
-  "metaTitle": "Packaging environmental claims in Australia: ACCC checklist",
+  "metaTitle": "ACCC keeps greenwashing in focus for 2026–27: what packaging claims brands should review",
   "category": "Packaging regulation & claims",
   "description": "A practical Australian review process for environmental claims used on packaging and in product marketing, grounded in current ACCC guidance and the Australian Consumer Law.",
   "publishedAt": "2026-11-30",
@@ -158,7 +158,7 @@ export const packagingEnvironmentalClaimsAustralia: Article = {
         "[ACCC environmental and sustainability claims guidance](https://www.accc.gov.au/consumers/advertising-and-promotions/environmental-and-sustainability-claims)",
         "[ACCC: guidance on business emissions claims to consumers, 20 October 2026](https://www.accc.gov.au/media-release/accc-releases-guidance-on-business-emissions-claims-to-consumers)",
         "[A guide to making emissions claims to consumers, October 2026](https://www.accc.gov.au/system/files/making-emissions-claims-to-consumers_1.pdf)",
-        "[Competition and Consumer Act 2010, Schedule 2: Australian Consumer Law](https://www.legislation.gov.au/C2004A00109/2026-05-27/2026-05-27/text/original/pdf/4)",
+        "[Competition and Consumer Act 2010, Schedule 2: Australian Consumer Law](https://www.legislation.gov.au/C2004A00109)",
         "[ACCC: A guide to making environmental claims for business](https://www.accc.gov.au/about-us/publications/a-guide-to-making-environmental-claims-for-business)"
       ],
       "afterListParagraphs": [

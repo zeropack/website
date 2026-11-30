@@ -1,7 +1,24 @@
 "use client";
 
 import { useId, useState } from "react";
+import Link from "next/link";
 import type { FaqItem } from "@/lib/types";
+
+function renderAnswer(text: string): React.ReactNode {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (match) {
+      return (
+        <Link key={i} href={match[2]} className="font-medium text-air hover:underline">
+          {match[1]}
+        </Link>
+      );
+    }
+    return part;
+  });
+}
 
 export function FAQAccordion({ items }: { items: FaqItem[] }) {
   const baseId = useId();
@@ -36,7 +53,7 @@ export function FAQAccordion({ items }: { items: FaqItem[] }) {
               hidden={!expanded}
               className={expanded ? "pb-5 text-sm leading-relaxed text-charcoal/75 sm:text-base" : "hidden"}
             >
-              <p className="whitespace-pre-line">{item.answer}</p>
+              <p className="whitespace-pre-line">{renderAnswer(item.answer)}</p>
               {item.ctaLabel && item.ctaHref ? (
                 <a
                   href={item.ctaHref}

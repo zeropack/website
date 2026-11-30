@@ -186,14 +186,14 @@ export function ArticleTemplate({ article }: { article: Article }) {
               {s.bullets ? (
                 <ul className="mt-4 list-disc space-y-2 pl-5 text-charcoal/75">
                   {s.bullets.map((b) => (
-                    <li key={b}>{b}</li>
+                    <li key={b}>{renderParagraph(b)}</li>
                   ))}
                 </ul>
               ) : null}
               {s.numberedList ? (
                 <ol className="mt-4 list-decimal space-y-3 pl-5 text-charcoal/75">
                   {s.numberedList.map((item, i) => (
-                    <li key={i}>{item}</li>
+                    <li key={i}>{renderParagraph(item)}</li>
                   ))}
                 </ol>
               ) : null}

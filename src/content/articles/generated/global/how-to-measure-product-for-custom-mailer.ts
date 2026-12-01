@@ -156,15 +156,9 @@ export const howToMeasureProductForCustomMailer: Article = {
     {
       id: "decision",
       heading: "A quick fit-test decision",
-      subsections: [
-        {
-          heading: "Proceed to specification review when",
-          bullets: ["representative units load and seal consistently", "the seams and closure are not under visible strain", "movement and presentation are acceptable", "the pack works with the required inner protection", "another packer can repeat the result", "final outside dimensions suit the intended shipping service"]
-        },
-        {
-          heading: "Revise the size or packaging choice when",
-          bullets: ["loading requires force", "the closure sits over a bulge or rigid corner", "the product presses hard against the film", "the proposed pack varies significantly between staff or units", "extra room undermines protection or presentation", "the product needs rigid or protective packaging that the mailer cannot provide alone"]
-        }
+      paragraphs: [
+        "Proceed to specification review when representative units load and seal consistently, the seams and closure show no undue strain, movement and presentation are acceptable, required inner protection works, another packer can repeat the result, and the final outside dimensions suit the intended shipping service.",
+        "If a check fails—for example, loading requires force, the closure sits over a bulge, the product presses hard against the film, packing varies between staff, or the product needs protection the mailer cannot provide—revise the size or packaging choice and test again."
       ]
     },
     {

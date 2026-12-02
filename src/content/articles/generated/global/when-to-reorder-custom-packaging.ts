@@ -49,13 +49,13 @@ export const whenToReorderCustomPackaging: Article = {
       heading: "Start with the decision you need to make",
       paragraphs: [
         "The reorder threshold is the inventory position at which you should begin the reorder process.",
-        "**Average daily use = units used in the selected history period ÷ calendar days in that period**",
-        "**Lead-time demand = adjusted average daily use × total replenishment days**",
-        "**Safety stock = a documented buffer in units, or adjusted average daily use × selected buffer days**",
-        "**Reorder threshold = lead-time demand + safety stock**",
-        "**Inventory position = usable stock on hand + confirmed inbound stock − reserved or committed units**",
-        "**Headroom above trigger = inventory position − reorder threshold**",
-        "**Estimated days until trigger = headroom above trigger ÷ adjusted average daily use**",
+        "Average daily use = units used in the selected history period ÷ calendar days in that period",
+        "Lead-time demand = adjusted average daily use × total replenishment days",
+        "Safety stock = a documented buffer in units, or adjusted average daily use × selected buffer days",
+        "Reorder threshold = lead-time demand + safety stock",
+        "Inventory position = usable stock on hand + confirmed inbound stock − reserved or committed units",
+        "Headroom above trigger = inventory position − reorder threshold",
+        "Estimated days until trigger = headroom above trigger ÷ adjusted average daily use",
         "Only calculate estimated days until the trigger when headroom is positive and the demand assumption is suitable. A zero or negative result means the trigger has already been reached. It does not prove that a replacement order can still arrive before stock runs out."
       ]
     },
@@ -84,7 +84,7 @@ export const whenToReorderCustomPackaging: Article = {
       heading: "Define usable stock before doing the calculation",
       paragraphs: [
         "Physical stock can overstate what is available. A count may include units that are damaged, obsolete, held for a particular order, printed with an old design or made to a specification that no longer suits the product.",
-        "The worksheet therefore uses **usable stock on hand + confirmed inbound − reserved or committed units**.",
+        "The worksheet therefore uses usable stock on hand + confirmed inbound − reserved or committed units.",
         "This is a practical planning definition for this worksheet. Your inventory system may use different terms, so document what each field means and apply it consistently."
       ],
       bullets: [
@@ -100,10 +100,10 @@ export const whenToReorderCustomPackaging: Article = {
       heading: "Break the replenishment timeline into stages",
       paragraphs: [
         "Custom packaging can involve more than production and freight. A reorder may need an internal forecast, artwork confirmation, proof approval, manufacturing, dispatch, transit and receiving.",
-        "**Internal review and decision:** allow for the time needed to approve quantity, budget and the current specification. If several people must sign off, include the normal decision time rather than assuming instant approval.",
-        "**Artwork or proofing:** if artwork is changing, allow for file preparation, proof review and corrections. If approved artwork is being reused without change, record that assumption.",
-        "**Production and dispatch:** use the supplier’s current written confirmation for the exact packaging specification. Do not treat a planning example or an older order as a standing production promise.",
-        "**Freight, customs and receiving:** use the current delivery method and route. Include customs or receiving time only where it applies. If the freight plan is not confirmed, show a range or mark the input for verification instead of creating false precision."
+        "Internal review and decision: allow for the time needed to approve quantity, budget and the current specification. If several people must sign off, include the normal decision time rather than assuming instant approval.",
+        "Artwork or proofing: if artwork is changing, allow for file preparation, proof review and corrections. If approved artwork is being reused without change, record that assumption.",
+        "Production and dispatch: use the supplier’s current written confirmation for the exact packaging specification. Do not treat a planning example or an older order as a standing production promise.",
+        "Freight, customs and receiving: use the current delivery method and route. Include customs or receiving time only where it applies. If the freight plan is not confirmed, show a range or mark the input for verification instead of creating false precision."
       ]
     },
     {
@@ -121,12 +121,12 @@ export const whenToReorderCustomPackaging: Article = {
       paragraphs: [
         "Assume a business uses 350 units of one packaging SKU per day. Internal review and approval takes 7 days, the supplier-confirmed production and dispatch input is 35 days, and freight, receiving and contingency total 42 days. The total replenishment time is therefore 84 days.",
         "For this hypothetical example, the buyer selects a 14-day buffer, has 42,000 usable units on hand, no confirmed inbound stock and 2,000 reserved units.",
-        "**Lead-time demand = 350 × 84 = 29,400 units**",
-        "**Safety stock = 350 × 14 = 4,900 units**",
-        "**Reorder threshold = 29,400 + 4,900 = 34,300 units**",
-        "**Inventory position = 42,000 + 0 − 2,000 = 40,000 units**",
-        "**Headroom above trigger = 40,000 − 34,300 = 5,700 units**",
-        "**Estimated days until trigger = 5,700 ÷ 350 = 16.3 days**",
+        "Lead-time demand = 350 × 84 = 29,400 units",
+        "Safety stock = 350 × 14 = 4,900 units",
+        "Reorder threshold = 29,400 + 4,900 = 34,300 units",
+        "Inventory position = 42,000 + 0 − 2,000 = 40,000 units",
+        "Headroom above trigger = 40,000 − 34,300 = 5,700 units",
+        "Estimated days until trigger = 5,700 ÷ 350 = 16.3 days",
         "On these hypothetical assumptions, the business would review and prepare the reorder now and expects its inventory position to reach the trigger in about 16 days.",
         "This is not a Zero Pack lead-time promise, a stockout guarantee or a recommendation to use a 14-day buffer. Recalculate when demand, specification, artwork, supplier timing, freight conditions or confirmed inbound stock changes."
       ]
@@ -136,8 +136,8 @@ export const whenToReorderCustomPackaging: Article = {
       heading: "Run at least two scenarios",
       paragraphs: [
         "A single calculation can hide how sensitive the result is to one assumption.",
-        "**Base case:** use recent average demand and the currently confirmed replenishment timeline.",
-        "**Higher-use or slower-supply case:** use a documented campaign, seasonal demand estimate or longer verified replenishment scenario."
+        "Base case: use recent average demand and the currently confirmed replenishment timeline.",
+        "Higher-use or slower-supply case: use a documented campaign, seasonal demand estimate or longer verified replenishment scenario."
       ],
       table: {
         headers: ["Input", "Base case", "Higher-use / slower-supply case"],

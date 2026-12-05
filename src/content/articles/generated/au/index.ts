@@ -5,6 +5,7 @@ import { whatIsAs5810HomeCompostableCertification } from "./what-is-as5810-home-
 import { microplasticsFoodPackagingAustralia } from "./microplastics-food-packaging-australia";
 import { packagingEnvironmentalClaimsAustralia } from "./packaging-environmental-claims-australia";
 import { softPlasticsCheckLocallyArlAustralia } from "./soft-plastics-check-locally-arl-australia";
+import { as4736CertificatePackagingArtworkAustralia } from "./as4736-certificate-packaging-artwork-australia";
 
 export const generatedAuArticles: Article[] = [
   apcoFy27PackagingFeesAustralia,
@@ -13,4 +14,5 @@ export const generatedAuArticles: Article[] = [
   microplasticsFoodPackagingAustralia,
   packagingEnvironmentalClaimsAustralia,
   softPlasticsCheckLocallyArlAustralia,
+  as4736CertificatePackagingArtworkAustralia,
 ];

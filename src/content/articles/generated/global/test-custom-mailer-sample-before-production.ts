@@ -111,9 +111,9 @@ export const testCustomMailerSampleBeforeProduction: Article = {
       id: "formal-testing",
       heading: "When formal testing is the better next step",
       paragraphs: [
-        "An internal sample sheet is a screening and operational-approval tool. Consider a qualified packaging designer, carrier laboratory or ISTA-certified laboratory when the product is fragile, high value, heavy, hazardous, temperature-sensitive, unusually shaped, subject to retailer requirements or exposed to a costly distribution risk.",
+        "An internal sample sheet is a screening and operational-approval tool. Consider a qualified packaging designer, carrier laboratory or ISTA-certified laboratory when the product is fragile, high value, heavy, temperature-sensitive, unusually shaped, subject to retailer requirements or exposed to a costly distribution risk. For hazardous goods, consult a qualified dangerous-goods packaging specialist and confirm the applicable regulatory testing separately. FedEx’s U.S. packaging-test guidance says it does not accept hazardous contents for testing and that substitution tests do not meet hazardous-material regulatory compliance or certification requirements.",
         "Use the current test and the correct protocol for the intended journey. ISTA says representative samples should be close to production items and that damage and package-degradation criteria should be set before testing. If certification is required, follow the protocol and laboratory requirements exactly.",
-        "FedEx asks test applicants to submit the package with all components in the exact configuration that would be sent to a customer. FedEx also states that a pass under its procedures is not a guarantee against damage or loss. Preserve that distinction in internal approval language."
+        "FedEx’s U.S. packaging-test instructions ask applicants to submit all components in the configuration intended for the customer. Check the applicable carrier’s local testing requirements for your market. FedEx also states that a pass under its procedures is not a guarantee against damage or loss. Preserve that distinction in internal approval language."
       ]
     },
     {
@@ -169,6 +169,7 @@ export const testCustomMailerSampleBeforeProduction: Article = {
         "[International Safe Transit Association — Getting Started with Design & Testing](https://www.ista.org/getting_started_with_design.php)",
         "[International Safe Transit Association — Can I certify an individual packaging material?](https://support.ista.org/portal/en/kb/articles/can-i)",
         "[International Safe Transit Association — Test Procedures](https://www.ista.org/test_procedures.php)",
+        "[FedEx — Available Packaging Tests (U.S.; dangerous-goods testing limits)](https://www.fedex.com/en-us/shipping/packaging/search-test-types.html)",
         "[FedEx — How To Apply for Testing and Prep Your Package](https://www.fedex.com/en-us/shipping/packaging/testing/application-instructions.html)",
         "[GS1 — How can I measure the quality of my printed barcodes?](https://support.gs1.org/support/solutions/articles/43000734152-how-can-i-measure-the-quality-of-my-printed-barcodes-/)",
         "[GS1 — 2D Barcodes at Retail Point-of-Sale Implementation Guideline](https://ref.gs1.org/guidelines/2d-in-retail/)"

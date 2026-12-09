@@ -1,4 +1,5 @@
 import type { Article } from "../../types";
+import { customPackagingOverrunsUnderruns } from "./custom-packaging-overruns-underruns";
 import { howToDisposeOfCompostablePackaging } from "./how-to-dispose-of-compostable-packaging";
 import { howToMeasureProductForCustomMailer } from "./how-to-measure-product-for-custom-mailer";
 import { singleVsDoubleAdhesiveMailersReturns } from "./single-vs-double-adhesive-mailers-returns";
@@ -7,6 +8,7 @@ import { testCustomMailerSampleBeforeProduction } from "./test-custom-mailer-sam
 import { whenToReorderCustomPackaging } from "./when-to-reorder-custom-packaging";
 
 export const generatedGlobalArticles: Article[] = [
+  customPackagingOverrunsUnderruns,
   storeCompostablePackagingStockRotation,
   testCustomMailerSampleBeforeProduction,
   whenToReorderCustomPackaging,
@@ -14,4 +16,3 @@ export const generatedGlobalArticles: Article[] = [
   singleVsDoubleAdhesiveMailersReturns,
   howToDisposeOfCompostablePackaging,
 ];
-

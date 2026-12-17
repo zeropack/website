@@ -1,4 +1,5 @@
 import type { Article } from "../../types";
+import { reviewCustomPackagingSupplierScorecard } from "./review-custom-packaging-supplier-scorecard";
 import { controlPackagingChangesRepeatOrders } from "./control-packaging-changes-repeat-orders";
 import { supplierCorrectiveActionCustomPackaging } from "./supplier-corrective-action-custom-packaging";
 import { approveCustomPackagingArtwork } from "./approve-custom-packaging-artwork";
@@ -14,6 +15,7 @@ import { testCustomMailerSampleBeforeProduction } from "./test-custom-mailer-sam
 import { whenToReorderCustomPackaging } from "./when-to-reorder-custom-packaging";
 
 export const generatedGlobalArticles: Article[] = [
+  reviewCustomPackagingSupplierScorecard,
   controlPackagingChangesRepeatOrders,
   supplierCorrectiveActionCustomPackaging,
   approveCustomPackagingArtwork,
